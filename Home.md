@@ -1,4 +1,6 @@
+
+![Screenshot (125)](https://github.com/Karan9186/myportfollio/assets/106045117/24c0630a-f0cc-4514-b6e9-6006f4295fd8)
 Welcome to the myportfollio wiki!
-![Screenshot (126)](https://github.com/Karan9186/myportfollio/assets/106045117/4efac8a7-3cc0-4231-a6de-a0ba3a6bf10a)
-![Screenshot (125)](https://github.com/Karan9186/myportfollio/assets/106045117/7c1fafd3-f15d-4d81-9e9b-0e342743258b)
-![Screenshot (124)](https://github.com/Karan9186/myportfollio/assets/106045117/f83d8f8a-0546-409e-a16f-d6c455092e77)
+![Screenshot (123)](https://github.com/Karan9186/myportfollio/assets/106045117/25876f20-0bb5-4e80-a949-91e940913f4b)
+![Screenshot (124)](https://github.com/Karan9186/myportfollio/assets/106045117/f5ec71ee-afa3-47d6-9c60-cfd169a24d5b)
+![Screenshot (126)](https://github.com/Karan9186/myportfollio/assets/106045117/8032bcee-302d-4450-9acc-c64d6d9c652e)
